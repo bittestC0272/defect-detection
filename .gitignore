@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+.env
+
+# Datasets and outputs
+data/mvtec_anomaly_detection/
+data/synthetic/
+results/
+*.png.cache
+*.pt
+*.pth
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# C++ build
+cpp/build/
+cpp/out/
+*.exp
+*.lib
+*.pdb
+
+# C# build
+csharp/**/bin/
+csharp/**/obj/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OMC working state
+.omc/
